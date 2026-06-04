@@ -12,6 +12,6 @@ I'm passionate about **Bioinformatics** — where biology meets code.
 
 ## 🧬 Projects
 
-**[Genome-Analyzer](https://github.com/your-username/Genome-Analyzer)** — Genome analysis tool focused on Covid-19 data using Python.
+**[Genome-Analyzer](https://github.com/Dimawoah/Genome-Analyzer)** — Genome analysis tool focused on Covid-19 data using Python.
 
-**[Neuro-Predictor-Parkinsons-AI](https://github.com/your-username/Neuro-Predictor-Parkinsons-AI)** — AI pipeline predicting MAO-B inhibitors for Parkinson's Disease, with 3D PyMOL visuals.
+**[Neuro-Predictor-Parkinsons-AI](https://github.com/Dimawoah/Neuro-Predictor-Parkinsons-AI)** — AI pipeline predicting MAO-B inhibitors for Parkinson's Disease, with 3D PyMOL visuals.
